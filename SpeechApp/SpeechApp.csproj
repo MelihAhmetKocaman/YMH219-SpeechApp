@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Windows 10 SDK hedefi: Windows.Media.SpeechSynthesis (Türkçe ses) API'lerine erişim sağlar -->
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>SpeechApp</RootNamespace>
+    <AssemblyName>SpeechApp</AssemblyName>
+    <!-- Vosk'un yerel (native) kütüphaneleri 64 bittir -->
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Windows'un yerleşik SAPI konuşma motorunu kullanan resmi Microsoft paketi -->
+    <PackageReference Include="System.Speech" Version="8.0.0" />
+    <!-- Çevrimdışı konuşma tanıma (Türkçe model desteği) -->
+    <PackageReference Include="Vosk" Version="0.3.38" />
+    <!-- Mikrofondan ses kaydı -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+</Project>
