@@ -1,0 +1,29 @@
+## Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+*.log
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## İşletim sistemi
+Thumbs.db
+Desktop.ini
+.DS_Store
